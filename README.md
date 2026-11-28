@@ -110,6 +110,8 @@ The desktop app is built with Tauri, React and TypeScript. Audio analysis is imp
 
 You can inspect the implementation, report issues and contribute improvements. Bundled dependencies, artwork, models and other third-party resources keep their own licenses. Those terms are listed in the [third-party notices](https://github.com/Stefan7kk/sion-keys-releases/blob/main/source/THIRD_PARTY_LICENSES.md).
 
+Sion Keys for Windows includes FFmpeg under the LGPL. The [FFmpeg source release](https://github.com/Stefan7kk/sion-keys-releases/releases/tag/ffmpeg-n9.0.2-48-gd4070a14ce-source) provides the exact source and build scripts for the bundled binaries.
+
 ## Contribute
 
 Browse the application in [source/](source/) or download the [v0.1.1 source ZIP](https://github.com/Stefan7kk/sion-keys-releases/releases/download/v0.1.1/SionKeys_0.1.1_source.zip).
