@@ -20,7 +20,7 @@
 <p align="center" dir="ltr">
   <a href="https://github.com/Stefan7kk/sion-keys-releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Stefan7kk/sion-keys-releases?style=flat-square&amp;label=release&amp;color=1f6feb"></a>
   <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%2F11-2d81ff?style=flat-square">
-  <a href="https://github.com/Stefan7kk/sion-keys-releases/releases/tag/android-v0.1.1"><img alt="Android 8 or newer" src="https://img.shields.io/badge/Android-8%2B-3ddc84?style=flat-square&amp;logo=android&amp;logoColor=white"></a>
+  <a href="https://github.com/Stefan7kk/sion-keys-releases/releases/tag/android-v0.1.3"><img alt="Android 8 or newer" src="https://img.shields.io/badge/Android-8%2B-3ddc84?style=flat-square&amp;logo=android&amp;logoColor=white"></a>
   <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/license-MIT-3a3a3a?style=flat-square"></a>
   <a href="https://github.com/Stefan7kk/sion-keys-releases/tree/main/source"><img alt="Source code" src="https://img.shields.io/badge/source-code-3a3a3a?style=flat-square"></a>
   <a href="https://github.com/Stefan7kk/sion-keys-releases/issues"><img alt="Report an issue" src="https://img.shields.io/badge/report-an%20issue-3a3a3a?style=flat-square"></a>
@@ -29,7 +29,7 @@
 
 <p align="center">
   <a href="https://github.com/Stefan7kk/sion-keys-releases/releases/latest"><img alt="Download Sion Keys for Windows (64-bit)" src="https://img.shields.io/badge/Download%20Sion%20Keys-Windows%2064--bit-0078D4?style=for-the-badge&amp;logo=windows&amp;logoColor=white"></a><br>
-  <a href="https://github.com/Stefan7kk/sion-keys-releases/releases/download/android-v0.1.1/SionKeys-0.1.1-android.apk"><img alt="Download Sion Keys for Android (APK)" src="https://img.shields.io/badge/Download%20Sion%20Keys-Android%20APK-3DDC84?style=for-the-badge&amp;logo=android&amp;logoColor=white"></a><br>
+  <a href="https://github.com/Stefan7kk/sion-keys-releases/releases/download/android-v0.1.3/SionKeys-0.1.3-android.apk"><img alt="Download Sion Keys for Android (APK)" src="https://img.shields.io/badge/Download%20Sion%20Keys-Android%20APK-3DDC84?style=for-the-badge&amp;logo=android&amp;logoColor=white"></a><br>
   <a href="https://github.com/Stefan7kk/sion-keys-releases/tree/main/source"><b>Source Code</b></a> · <a href="https://github.com/Stefan7kk/sion-keys-releases/releases">All releases</a>
 </p>
 
@@ -96,7 +96,7 @@
 ## Quick Start
 
 1. Download [Sion Keys for Windows](https://github.com/Stefan7kk/sion-keys-releases/releases/latest) and install it. The current release is [v0.1.1](https://github.com/Stefan7kk/sion-keys-releases/releases/tag/v0.1.1). The [installation guide](INSTALLATION.md) explains how to confirm the installer.
-   On an Android phone, download the [APK](https://github.com/Stefan7kk/sion-keys-releases/releases/download/android-v0.1.1/SionKeys-0.1.1-android.apk) instead (first beta, see the [Android notes](https://github.com/Stefan7kk/sion-keys-releases/releases/tag/android-v0.1.1)). Open it and allow installs from your browser when Android asks.
+   On an Android phone, download the [APK](https://github.com/Stefan7kk/sion-keys-releases/releases/download/android-v0.1.3/SionKeys-0.1.3-android.apk) instead (beta, see the [Android notes](https://github.com/Stefan7kk/sion-keys-releases/releases/tag/android-v0.1.3)). Open it and allow installs from your browser when Android asks.
 2. Open an audio file or use a supported YouTube link.
 3. Analyze the song.
 4. Explore the estimated key and the detected chords.
