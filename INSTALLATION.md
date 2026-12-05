@@ -1,6 +1,6 @@
 # Installing and updating Sion Keys
 
-Sion Keys is distributed as a Windows x64 desktop installer.
+Sion Keys is distributed as a Windows x64 desktop installer and, in beta, as an Android app (APK).
 
 ## Install
 
@@ -11,6 +11,14 @@ Sion Keys is distributed as a Windows x64 desktop installer.
 The installer includes the core audio analysis engine. The separate Whisper setup is optional and is used for local lyric transcription and verification. If a release includes that helper, see its release notes for setup details.
 
 Windows may show an unknown-publisher warning for the installer. Confirm the installer came from the official release and compare its SHA-256 checksum before running it.
+
+## Install on Android (beta)
+
+1. On your phone, open the [Android release](https://github.com/Stefan7kk/sion-keys-releases/releases/tag/android-v0.1.1) and download `SionKeys-0.1.1-android.apk` ([direct link](https://github.com/Stefan7kk/sion-keys-releases/releases/download/android-v0.1.1/SionKeys-0.1.1-android.apk)).
+2. Open the file. If Android asks, allow your browser or Files app to **install unknown apps**, then tap **Install**.
+3. Open **Sion Keys**. It needs Android 8.0 or newer.
+
+The app is not in Google Play yet, so Android may warn that it is from an unknown source. To check the download, compare its SHA-256 with `SHA256SUMS-android.txt` from the same release. The Android app does not update itself: install the newer APK over the old one.
 
 ## Verify a download
 
