@@ -1,6 +1,6 @@
 # Sion Keys for Android: Privacy Policy
 
-Effective 7 December 2026. Developer: Stefan Dimov. Contact: open an issue at https://github.com/Stefan7kk/sion-keys-releases/issues
+Effective 7 December 2026. Developer: Stefan Dimov. Contact: stefan64official@gmail.com
 
 Sion Keys finds the key and chords of a song. This policy says what the app does with your data. In short: it has no accounts, no ads and no analytics, and it does not sell or share personal data.
 
@@ -24,4 +24,4 @@ The app only asks for internet access.
 The app is not directed at children and collects no personal data from anyone.
 
 ## Changes and contact
-If this policy changes, the new version will be published at this address with a new date. Questions: open an issue at https://github.com/Stefan7kk/sion-keys-releases/issues
+If this policy changes, the new version will be published at this address with a new date. Questions: stefan64official@gmail.com
