@@ -14,7 +14,7 @@ Windows may show an unknown-publisher warning for the installer. Confirm the ins
 
 ## Install on Android (beta)
 
-1. On your phone, open the [Android release](https://github.com/Stefan7kk/sion-keys-releases/releases/tag/android-v0.1.4) and download `SionKeys-0.1.4-android.apk` ([direct link](https://github.com/Stefan7kk/sion-keys-releases/releases/download/android-v0.1.4/SionKeys-0.1.4-android.apk)).
+1. On your phone, open the [Android release](https://github.com/Stefan7kk/sion-keys-releases/releases/tag/android-v0.1.7) and download `SionKeys-0.1.7-android.apk` ([direct link](https://github.com/Stefan7kk/sion-keys-releases/releases/download/android-v0.1.7/SionKeys-0.1.7-android.apk)).
 2. Open the file. If Android asks, allow your browser or Files app to **install unknown apps**, then tap **Install**.
 3. Open **Sion Keys**. It needs Android 8.0 or newer.
 
